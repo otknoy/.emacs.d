@@ -17,6 +17,7 @@
  ("dockerfile-mode" . "97733ce074b1252c1270fd5e8a53d178b66668ed")
  ("el-get" . "5c1e9c10860f35a1ee6e56b8d19505913b1c2ff2")
  ("eldoc" . "15542c2137f9805547919ce81064c535cf6ba028")
+ ("emacs-elisp-autofmt" . "157f3d319499cf438b5c13170378e6f899b4f9d4")
  ("emacs-reformatter" . "284a5e6df7d700082f96eac83a6cab9c2677dfa3")
  ("emacsmirror-mirror" . "ba30d6bc3ba2d419106b6f893450216c2142bf91")
  ("exec-path-from-shell" . "6146fdc16e9882df270be7e58ae8d628032d6bc4")

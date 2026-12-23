@@ -9,6 +9,8 @@
 
 .cache/
 eln-cache/
+/elisp-autofmt-cache/
+/.elisp-autofmt-cache/
 recentf
 
 projects
