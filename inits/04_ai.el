@@ -5,5 +5,6 @@
   :commands (gptel gptel-menu gptel-send)
   :config
   (require 'gptel-openai-oauth)
-  (setq gptel-backend (gptel-make-openai-oauth "ChatGPT Plus")
-        gptel-model 'gpt-6.1-sol))
+  (setq
+   gptel-backend (gptel-make-openai-oauth "ChatGPT Plus")
+   gptel-model 'gpt-6.1-sol))

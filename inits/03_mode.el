@@ -2,8 +2,7 @@
 
 (use-package go-mode
   :ensure t
-  :custom
-  (gofmt-command "gosimports")
+  :custom (gofmt-command "gosimports")
   :hook
   (before-save . gofmt-before-save)
   (go-mode . (lambda () (setq tab-width 2)))
@@ -35,10 +34,15 @@
   :ensure t
   :bind ("C-c e" . macrostep-expand))
 
+(use-package elisp-autofmt
+  :ensure t
+  :commands (elisp-autofmt-buffer elisp-autofmt-region)
+  :hook (emacs-lisp-mode . elisp-autofmt-mode)
+  :custom (elisp-autofmt-load-packages-local '("use-package-core")))
+
 (use-package markdown-mode
   :ensure t
-  :custom
-  (markdown-command "markdown"))
+  :custom (markdown-command "markdown"))
 
 (use-package yaml-mode
   :ensure t)
@@ -52,9 +56,10 @@
 (use-package reformatter
   :ensure t
   :config
-  (reformatter-define yamlfmt
-		      :program "yamlfmt"
-		      :args '("-in")
-		      :lighter " YAMLfmt")
+  (reformatter-define
+   yamlfmt
+   :program "yamlfmt"
+   :args '("-in")
+   :lighter " YAMLfmt")
   (add-hook 'yaml-mode-hook #'yamlfmt-on-save-mode)
   (add-hook 'yaml-ts-mode-hook #'yamlfmt-on-save-mode))
