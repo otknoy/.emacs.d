@@ -1,4 +1,4 @@
-;;; init.el --- my init.el
+;;; init.el --- my init.el -*- lexical-binding: t; -*-
 
 ;;; Commentary:
 
